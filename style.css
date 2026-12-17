@@ -444,3 +444,37 @@ html {
         font-size: 38px;
     }
 }
+/* Fix horizontal overflow */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Vertical Navigation Menu */
+
+header {
+    height: auto;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px 15px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+nav a {
+    margin: 0;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #39232b;
+    color: white;
+}
